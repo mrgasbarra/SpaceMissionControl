@@ -1,0 +1,10 @@
+.MissionFilter button {
+    background-color: black;
+    color: white;
+    border: 1px solid red;
+    padding: 6px 12px;
+    margin-right: 8px;
+    cursor: pointer;
+    width: 120px;     
+    text-align: center;
+}

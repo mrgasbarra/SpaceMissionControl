@@ -1,0 +1,38 @@
+body {
+    background-color: black;
+     font-family: system-ui, -apple-system, sans-serif;
+}   
+
+.mission-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border: 1px solid white;
+    padding: 4px 6px 14px 16px;
+    margin: 6px 0;
+    list-style: none;
+}
+
+.MissionCard p {
+    margin: px 0;
+}
+
+.MissionCard h3 {
+    margin: 10px 0;
+}
+
+.mission-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mission-actions button {
+    margin: 0;
+    padding: 2px 2px;
+}
+
+ul {
+    padding-left: 0;
+    margin: 0;
+}
